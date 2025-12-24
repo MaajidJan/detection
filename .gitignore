@@ -1,0 +1,26 @@
+__pycache__/
+*.py[cod]
+.vscode/
+.env
+env/
+venv/
+*.log
+*.sqlite3
+*.db
+*.pyc
+*.pyo
+*.class
+*.exe
+*.dll
+*.so
+*.dylib
+*.egg-info/
+build/
+dist/
+*.tar.gz
+*.zip
+*.egg
+*.DS_Store
+*.docx
+# Ignore system-specific serial ports config
+local_config.py
